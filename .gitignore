@@ -1,0 +1,18 @@
+# Local development environment
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+
+# Private photographs and raw shirt photos
+images/
+*.jpg
+*.jpeg
+
+# Downloaded external pose model
+models/*.task
+
+# Development artifacts
+.DS_Store
