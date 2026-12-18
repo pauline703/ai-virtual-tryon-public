@@ -20,10 +20,10 @@ Upload a photograph of a person and the app overlays a real, photographed T-shir
 The following examples demonstrate the virtual try-on with the same garment in two different poses. Both results were generated using the same pose-estimation and garment-transformation pipeline. 
 
 Example 1: Front-facing pose
-screenshots/tryon_front.png
+![Front-facing virtual try-on](screenshots/tryon_front.png)
 
 Example 2: Alternative pose
-screenshots/tryon_pose.png
+![Alternative pose virtual try-on](screenshots/tryon_pose.png)
 
 The application automatically detects body landmarks and adjusts the garment's position, rotation and scale. The results are approximate 2D overlays rather than physically accurate clothing simulations.
 
